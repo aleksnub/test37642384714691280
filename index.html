@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Станислав Семиков — frontend / backend разработчик</title>
+  <meta name="description" content="Лендинг-презентация разработчика: стек, опыт, подход к задачам, AI-инструменты, кейсы и форма обратной связи.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="logo" href="#top" aria-label="На главную">
+      <span class="logo__mark">SS</span>
+      <span class="logo__text">Developer</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-nav-toggle>
+      <span></span><span></span><span></span>
+      <span class="visually-hidden">Открыть меню</span>
+    </button>
+
+    <nav class="nav" id="main-nav" data-nav>
+      <a href="#about">О себе</a>
+      <a href="#workflow">Подход</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#ai">AI</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero__content">
+        <p class="eyebrow">Frontend • API • WordPress • интеграции</p>
+        <h1>Делаю понятные интерфейсы и рабочую логику без «красивой пустоты».</h1>
+        <p class="hero__lead">
+          Я собираю страницы, формы, интеграции и небольшие веб-сервисы: от аккуратной верстки до API-обработки, отправки писем, ошибок и проверки результата.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#contacts">Связаться</a>
+          <a class="button button--ghost" href="#cases">Посмотреть кейсы</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Краткая сводка">
+        <div class="hero-card__top">
+          <span class="status-dot"></span>
+          <span>Готов к задачам</span>
+        </div>
+        <dl class="stats">
+          <div><dt>Стек</dt><dd>JS, PHP, WP, CSS</dd></div>
+          <div><dt>Фокус</dt><dd>интерфейс + логика</dd></div>
+          <div><dt>Подход</dt><dd>проверка → правка → результат</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / Информация о себе</p>
+        <h2>Разработчик, который соединяет верстку, WordPress и прикладную серверную логику.</h2>
+      </div>
+      <div class="grid cards-3">
+        <article class="card">
+          <h3>Стек</h3>
+          <p>HTML, CSS/SCSS, JavaScript, TypeScript на уровне проектной логики, PHP, WordPress, WooCommerce, REST API, Git, Docker.</p>
+        </article>
+        <article class="card">
+          <h3>Опыт</h3>
+          <p>Лендинги, формы заявок, интеграции с внешними сервисами, техническая настройка сайтов, переносы, исправление ошибок и улучшение производительности.</p>
+        </article>
+        <article class="card">
+          <h3>Направления</h3>
+          <p>Frontend-разработка, WordPress-доработки, API-интеграции, автоматизация процессов, простые панели и служебные веб-инструменты.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="workflow">
+      <div class="section-heading section-heading--sticky">
+        <p class="eyebrow">02 / Как я работаю</p>
+        <h2>Сначала делаю рабочий контур, потом довожу внешний вид и устойчивость.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline__item">
+          <span>1</span>
+          <div><h3>Уточняю задачу</h3><p>Фиксирую цель, входные данные, ожидаемый результат, ограничения и критерии приемки.</p></div>
+        </article>
+        <article class="timeline__item">
+          <span>2</span>
+          <div><h3>Собираю минимально рабочую версию</h3><p>Делаю интерфейс, обработку формы, API, проверку ошибок и понятный результат для пользователя.</p></div>
+        </article>
+        <article class="timeline__item">
+          <span>3</span>
+          <div><h3>Проверяю крайние случаи</h3><p>Пустые поля, неверный email, ошибка сервера, повторная отправка, состояние загрузки и успешный ответ.</p></div>
+        </article>
+        <article class="timeline__item">
+          <span>4</span>
+          <div><h3>Документирую решение</h3><p>Оставляю README, команды запуска, структуру проекта и поясняю, какие решения были выбраны.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="section-heading">
+        <p class="eyebrow">03 / Кейсы и опыт</p>
+        <h2>Примеры проектов, где важен был полный цикл: интерфейс → логика → проверка.</h2>
+      </div>
+      <div class="case-list">
+        <article class="case-card">
+          <div><span class="tag">WordPress</span><span class="tag">API</span></div>
+          <h3>Лендинг с AI-оценкой проекта</h3>
+          <p>Делал блок, который принимает описание проекта, отправляет запрос на сервер, получает приблизительную оценку стоимости и подставляет текст в форму заявки.</p>
+          <ul><li>лично: фронт блока, AJAX-логика, обработка ошибок;</li><li>результат: пользователь сразу получает понятный следующий шаг.</li></ul>
+        </article>
+        <article class="case-card">
+          <div><span class="tag">WooCommerce</span><span class="tag">PHP</span></div>
+          <h3>Интеграция оплаты с серверной системой подписок</h3>
+          <p>Настраивал передачу оплаченных заказов из WooCommerce в отдельный PHP API с подписью события, журналами и защитой от повторов.</p>
+          <ul><li>лично: обработчик событий, API-запросы, проверка подписи;</li><li>результат: после оплаты подписка создается автоматически.</li></ul>
+        </article>
+        <article class="case-card">
+          <div><span class="tag">Frontend</span><span class="tag">CSS</span></div>
+          <h3>Адаптивные лендинги и коммерческие страницы</h3>
+          <p>Верстал страницы с учетом мобильных экранов, читаемой структуры, скорости загрузки, форм заявок и понятных сценариев пользователя.</p>
+          <ul><li>лично: структура, стили, адаптивность, исправление конфликтов темы;</li><li>результат: страница выглядит аккуратно и выполняет бизнес-задачу.</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section ai-section" id="ai">
+      <div class="section-heading">
+        <p class="eyebrow">04 / AI-инструменты</p>
+        <h2>AI использую как ускоритель, но финальные решения проверяю вручную.</h2>
+      </div>
+      <div class="ai-box">
+        <div>
+          <h3>Мини AI-helper</h3>
+          <p>Ниже — демонстрация AI-подхода без обязательной оплаты внешнего API. Скрипт анализирует описание задачи и формирует краткую сводку: тип задачи, риски и следующий шаг. При наличии ключа OpenAI такой блок можно заменить настоящим API-вызовом.</p>
+        </div>
+        <form class="ai-helper" data-ai-form>
+          <label for="ai-task">Опишите задачу</label>
+          <textarea id="ai-task" name="task" rows="4" placeholder="Например: нужен лендинг с формой, отправкой писем и интеграцией с CRM"></textarea>
+          <button class="button button--secondary" type="submit">Сделать краткую сводку</button>
+          <div class="ai-result" data-ai-result aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts">
+      <div class="section-heading">
+        <p class="eyebrow">05 / Контакты</p>
+        <h2>Форма обратной связи с API-обработкой, ошибками и письмами.</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-card">
+          <h3>Связаться напрямую</h3>
+          <p>Email: <a href="mailto:relokantinc@gmail.com">relokantinc@gmail.com</a></p>
+          <p>Telegram / HH: можно указать свои ссылки перед отправкой тестового.</p>
+          <p class="muted">Владельцу сайта приходит заявка, пользователю — копия сообщения.</p>
+        </div>
+
+        <form class="contact-form" action="api/contact.php" method="post" novalidate data-contact-form>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Ваше имя">
+            <small data-error-for="name"></small>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+374 ...">
+            <small data-error-for="phone"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+            <small data-error-for="email"></small>
+          </div>
+          <div class="field field--full">
+            <label for="message">Комментарий</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Кратко опишите задачу"></textarea>
+            <small data-error-for="message"></small>
+          </div>
+          <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="button button--primary field--full" type="submit" data-submit-button>Отправить сообщение</button>
+          <div class="form-status field--full" data-form-status aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span data-year></span> Алексей Королёв. Тестовый лендинг-презентация.</p>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
